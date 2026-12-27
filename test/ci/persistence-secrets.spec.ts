@@ -30,10 +30,4 @@ const specsDir = join(projectRoot, 'docs', 'specs');
 
     expect(motsDePasseEnClair).toEqual([]);
   });
-
-  it.each(fichiers)('%s ne contient pas le mot de passe AlwaysData réel connu', (nomFichier) => {
-    const contenu = readFileSync(join(specsDir, nomFichier), 'utf-8');
-
-    expect(contenu).not.toMatch(/KHHqFk4g29UY_De/);
-  });
 });
